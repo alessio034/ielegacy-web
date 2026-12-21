@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELegacy — abre páginas en el motor de Internet Explorer</title>
+  <meta name="description" content="IELegacy abre páginas y sitios antiguos en el motor de Internet Explorer (MSHTML) de Windows, desde Chrome o Edge. Sin límites, gratis y de código abierto." />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">
+        <img src="assets/logo.png" alt="IELegacy" width="36" height="36" />
+        <span>IELegacy</span>
+      </a>
+      <nav class="links">
+        <a href="#features">Características</a>
+        <a href="#install">Instalación</a>
+        <a href="#faq">Preguntas</a>
+        <a class="btn-ghost" href="#donate">Donar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <img class="hero-logo" src="assets/logo.png" alt="" width="96" height="96" />
+        <h1>Abre sitios antiguos en el <span class="accent">motor de Internet Explorer</span></h1>
+        <p class="lead">
+          IELegacy abre páginas, intranets, ERP, banca y portales antiguos en el motor
+          de IE (MSHTML/Trident) de Windows, directamente desde Chrome o Edge.
+          Con Java y ActiveX, reglas automáticas por URL y tus contraseñas guardadas de IE.
+          <strong>Gratis, sin límites y de código abierto.</strong>
+        </p>
+        <div class="cta">
+          <a class="btn-primary" href="#install">Descargar para Windows</a>
+          <a class="btn-ghost" href="#donate">💚 Apoyar el proyecto</a>
+        </div>
+        <p class="sub">Windows 10/11 · Chrome 109+ o Edge · No necesita permisos de administrador</p>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="wrap">
+        <h2>Qué hace</h2>
+        <div class="grid">
+          <article class="card"><h3>🖥️ Motor de IE real</h3><p>Muestra la página con el control WebBrowser (MSHTML) de Windows, el mismo Trident de IE11.</p></article>
+          <article class="card"><h3>☕ Java y ActiveX</h3><p>Host de 32 bits como los procesos de IE11: carga Java, Silverlight, Flash y controles ActiveX antiguos.</p></article>
+          <article class="card"><h3>🔀 Reglas automáticas</h3><p>Marca un sitio una vez y se abrirá siempre en IE automáticamente al visitarlo en Chrome.</p></article>
+          <article class="card"><h3>🔑 Contraseñas de IE</h3><p>Doble clic en el campo de usuario y aparecen tus accesos guardados del Administrador de credenciales de Windows.</p></article>
+          <article class="card"><h3>🗂️ Pestañas</h3><p>Ventana con pestañas, menús estilo IE (Archivo, Edición, Ver…), cookies del sitio y modos de documento IE7–IE11.</p></article>
+          <article class="card"><h3>🔒 Todo local</h3><p>No recopila ni envía datos. Usa la configuración de IE de tu propio usuario. Código abierto y revisable.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="shots" class="section alt">
+      <div class="wrap">
+        <h2>Capturas</h2>
+        <p class="muted">Añade aquí tus imágenes en <code>assets/shot1.png</code>, <code>shot2.png</code>…</p>
+        <div class="shots">
+          <div class="shot-ph">Captura 1</div>
+          <div class="shot-ph">Captura 2</div>
+          <div class="shot-ph">Captura 3</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <div class="wrap">
+        <h2>Instalación</h2>
+        <ol class="steps">
+          <li>
+            <strong>Descarga el paquete</strong> y descomprímelo.
+            <div class="dl"><a class="btn-primary" href="download/IELegacy-latest.zip">⬇ Descargar IELegacy (.zip)</a></div>
+          </li>
+          <li><strong>Instala el auxiliar</strong>: dentro de la carpeta, botón derecho en <code>install.ps1</code> → «Ejecutar con PowerShell», o:
+            <pre><code>powershell -ExecutionPolicy Bypass -File .\install.ps1</code></pre>
+          </li>
+          <li>Abre <code>chrome://extensions</code>, activa <strong>Modo de desarrollador</strong>, pulsa <strong>Cargar descomprimida</strong> y elige la carpeta <code>extension</code>.</li>
+          <li>Abre la configuración de la extensión: debe decir <strong>«Conectado»</strong>. ¡Listo!</li>
+        </ol>
+        <p class="muted">Solo Windows. El instalador se queda en tu usuario (<code>%LOCALAPPDATA%</code>), sin administrador.</p>
+      </div>
+    </section>
+
+    <section id="donate" class="section alt">
+      <div class="wrap center">
+        <h2>Apoya el proyecto 💚</h2>
+        <p class="lead">
+          IELegacy es gratis y de código abierto. Si te ahorra tiempo con esos sitios que
+          solo funcionan en Internet Explorer, puedes invitarme un café. ¡Gracias!
+        </p>
+        <!-- Reemplaza TU_USUARIO_PAYPAL por tu enlace real de paypal.me -->
+        <a class="btn-donate" href="https://www.paypal.me/TU_USUARIO_PAYPAL" target="_blank" rel="noopener">
+          Donar con PayPal
+        </a>
+        <p class="sub">También puedes compartir el proyecto o dejar una estrella en GitHub.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap">
+        <h2>Preguntas frecuentes</h2>
+        <details><summary>¿Funciona en Mac o Linux?</summary><p>No. Usa el motor de Internet Explorer, que es parte de Windows. Es solo Windows 10/11.</p></details>
+        <details><summary>¿Es seguro? ¿Lee mis contraseñas de Chrome?</summary><p>No lee contraseñas de Chrome ni de Edge: esos almacenes están cifrados. Solo lee el Administrador de credenciales de Windows (el mismo que usa IE), con tus propias credenciales, y todo ocurre en tu equipo.</p></details>
+        <details><summary>¿Por qué abre una ventana aparte?</summary><p>El motor de IE no se puede incrustar dentro de la pestaña de Chrome, así que la página se muestra en su propia ventana con pestañas.</p></details>
+        <details><summary>¿Necesito ser administrador?</summary><p>No. Se instala solo para tu usuario.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>IELegacy · Software libre bajo licencia MIT</span>
+      <a href="privacy.html">Política de privacidad</a>
+    </div>
+  </footer>
+</body>
+</html>

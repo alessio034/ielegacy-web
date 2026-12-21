@@ -77,6 +77,10 @@ a { color: var(--teal); text-decoration: none; }
 .steps li { margin-bottom: 18px; }
 .steps code, .card code, .muted code { background: #dfeae9; padding: 2px 6px; border-radius: 5px; font-size: .92em; }
 .dl { margin-top: 10px; }
+.hash { margin: 8px 0 0; font-size: .82rem; color: var(--muted); word-break: break-all; }
+.hash code { background: #dfeae9; padding: 2px 6px; border-radius: 5px; }
+.note { max-width: 760px; margin: 22px auto 0; background: #fff8ec; border: 1px solid #f0d9a8; border-left: 4px solid var(--amber); border-radius: 10px; padding: 14px 18px; color: #5a4a22; font-size: .95rem; }
+.note a { color: var(--teal); font-weight: 600; }
 pre { background: var(--ink); color: #d7f0ed; padding: 14px 16px; border-radius: 10px; overflow:auto; }
 pre code { background: none; color: inherit; }
 

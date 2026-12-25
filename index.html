@@ -82,16 +82,18 @@
         <h2>Instalación</h2>
         <ol class="steps">
           <li>
-            <strong>Descarga el paquete</strong> y descomprímelo.
-            <div class="dl"><a class="btn-primary" href="https://github.com/alessio034/ielegacy-web/releases/download/v1.0.1/IELegacy-1.0.1.zip">⬇ Descargar IELegacy 1.0.1 (.zip)</a></div>
-            <p class="hash">SHA-256: <code>85def61ff53d9e580508ca4edbcf893286fdba6b409ac60cb540e709a168d1b7</code></p>
+            <strong>Instala la extensión</strong> desde la Chrome Web Store (sirve para Chrome y Edge).
+            <div class="dl"><a class="btn-primary" href="https://chromewebstore.google.com/detail/phhjbmbkfaeponnjcmdpnfjhenahnabf" target="_blank" rel="noopener">Añadir desde la Chrome Web Store</a></div>
           </li>
-          <li><strong>Instala el auxiliar</strong>: dentro de la carpeta, botón derecho en <code>install.ps1</code> → «Ejecutar con PowerShell», o:
-            <pre><code>powershell -ExecutionPolicy Bypass -File .\install.ps1</code></pre>
+          <li>
+            <strong>Descarga el programa para Windows</strong> y descomprime el ZIP. Es el que muestra las páginas con el motor de IE; la extensión lo necesita para funcionar.
+            <div class="dl"><a class="btn-primary" href="https://github.com/alessio034/ielegacy-web/releases/download/v1.0.2/IELegacy-1.0.2.zip">⬇ Descargar IELegacy 1.0.2 (.zip)</a></div>
+            <p class="hash">SHA-256: <code>3fe10c11642c856bf30d9686d6d2027c4bec1287085daff06d47ca04e6fb2f96</code></p>
           </li>
-          <li>Abre <code>chrome://extensions</code>, activa <strong>Modo de desarrollador</strong>, pulsa <strong>Cargar descomprimida</strong> y elige la carpeta <code>extension</code>.</li>
-          <li>Abre la configuración de la extensión: debe decir <strong>«Conectado»</strong>. ¡Listo!</li>
+          <li>Dentro de la carpeta descomprimida, haz <strong>doble clic en <code>Instalar.cmd</code></strong>. Si Windows muestra un aviso, pulsa «Más información» → «Ejecutar de todas formas».</li>
+          <li>Abre la configuración de la extensión (clic derecho en su icono) y pulsa <strong>«Comprobar de nuevo»</strong>: debe decir <strong>«Conectado»</strong>. ¡Listo!</li>
         </ol>
+        <p class="muted">¿Te sale «Access to the specified native messaging host is forbidden»? Tienes una versión anterior del programa: descarga la 1.0.2 y repite el paso 3.</p>
         <p class="muted">Solo Windows. El instalador se queda en tu usuario (<code>%LOCALAPPDATA%</code>), sin administrador.</p>
         <div class="note">
           <strong>¿El navegador o el antivirus lo marca al descargar?</strong> Es un <strong>falso positivo</strong>: al ser un archivo nuevo y sin firma digital, algunos antivirus lo bloquean por precaución. No contiene virus — el paquete son solo scripts, código fuente y la extensión, y es de código abierto. Compara el <strong>SHA-256</strong> de arriba para asegurarte de que es el archivo correcto y pulsa «Conservar». También puedes bajarlo desde la <a href="https://github.com/alessio034/ielegacy-web/releases/latest">página de versiones (Releases)</a>.

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "url": "https://alessio034.github.io/ielegacy-web/",
-  "notes": "Corrige la barra de pestañas y agrega aviso de actualización."
+  "notes": "Corrige la conexión con la extensión instalada desde la Chrome Web Store."
 }

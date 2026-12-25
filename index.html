@@ -86,17 +86,15 @@
             <div class="dl"><a class="btn-primary" href="https://chromewebstore.google.com/detail/phhjbmbkfaeponnjcmdpnfjhenahnabf" target="_blank" rel="noopener">Añadir desde la Chrome Web Store</a></div>
           </li>
           <li>
-            <strong>Descarga el programa para Windows</strong> y descomprime el ZIP. Es el que muestra las páginas con el motor de IE; la extensión lo necesita para funcionar.
-            <div class="dl"><a class="btn-primary" href="https://github.com/alessio034/ielegacy-web/releases/download/v1.0.2/IELegacy-1.0.2.zip">⬇ Descargar IELegacy 1.0.2 (.zip)</a></div>
-            <p class="hash">SHA-256: <code>3fe10c11642c856bf30d9686d6d2027c4bec1287085daff06d47ca04e6fb2f96</code></p>
+            <strong>Descarga el programa para Windows</strong> y ábrelo. Es el que muestra las páginas con el motor de IE; la extensión lo necesita para funcionar.
+            <div class="dl"><a class="btn-primary" href="https://github.com/alessio034/ielegacy-web/releases/download/v1.1.0/IELegacySetup.exe">⬇ Descargar IELegacy 1.1.0 para Windows</a></div>
+            <p class="hash">SHA-256: <code>8becc4152b07381182d80b603f9ecee0c0edfabdf35f109f8fe43db0068ae42f</code></p>
           </li>
-          <li>Dentro de la carpeta descomprimida, haz <strong>doble clic en <code>Instalar.cmd</code></strong>. Si Windows muestra un aviso, pulsa «Más información» → «Ejecutar de todas formas».</li>
-          <li>Abre la configuración de la extensión (clic derecho en su icono) y pulsa <strong>«Comprobar de nuevo»</strong>: debe decir <strong>«Conectado»</strong>. ¡Listo!</li>
+          <li>Vuelve a la configuración de la extensión: dirá <strong>«Conectado»</strong>. ¡Listo!</li>
         </ol>
-        <p class="muted">¿Te sale «Access to the specified native messaging host is forbidden»? Tienes una versión anterior del programa: descarga la 1.0.2 y repite el paso 3.</p>
-        <p class="muted">Solo Windows. El instalador se queda en tu usuario (<code>%LOCALAPPDATA%</code>), sin administrador.</p>
+        <p class="muted">Solo Windows. Se instala en tu usuario, sin administrador, y se quita desde Configuración › Aplicaciones. ¿Prefieres el código fuente? Descarga el <a href="https://github.com/alessio034/ielegacy-web/releases/download/v1.1.0/IELegacy-1.1.0.zip">ZIP</a> y abre <code>Instalar.cmd</code>, que lo compila en tu equipo.</p>
         <div class="note">
-          <strong>¿El navegador o el antivirus lo marca al descargar?</strong> Es un <strong>falso positivo</strong>: al ser un archivo nuevo y sin firma digital, algunos antivirus lo bloquean por precaución. No contiene virus — el paquete son solo scripts, código fuente y la extensión, y es de código abierto. Compara el <strong>SHA-256</strong> de arriba para asegurarte de que es el archivo correcto y pulsa «Conservar». También puedes bajarlo desde la <a href="https://github.com/alessio034/ielegacy-web/releases/latest">página de versiones (Releases)</a>.
+          <strong>¿El navegador o el antivirus lo marca al descargar?</strong> Es un <strong>falso positivo</strong>: al ser un archivo nuevo y sin firma digital, algunos antivirus lo bloquean por precaución. No contiene virus y el código fuente va incluido en el ZIP. Si Windows muestra «Windows protegió su PC», pulsa «Más información» → «Ejecutar de todas formas». Compara el <strong>SHA-256</strong> de arriba para asegurarte de que es el archivo correcto y pulsa «Conservar». También puedes bajarlo desde la <a href="https://github.com/alessio034/ielegacy-web/releases/latest">página de versiones (Releases)</a>.
         </div>
       </div>
     </section>
@@ -120,7 +118,7 @@
         <h2>Preguntas frecuentes</h2>
         <details><summary>¿Funciona en Mac o Linux?</summary><p>No. Usa el motor de Internet Explorer, que es parte de Windows. Es solo Windows 10/11.</p></details>
         <details><summary>¿Es seguro? ¿Lee mis contraseñas de Chrome?</summary><p>No lee contraseñas de Chrome ni de Edge: esos almacenes están cifrados. Solo lee el Administrador de credenciales de Windows (el mismo que usa IE), con tus propias credenciales, y todo ocurre en tu equipo.</p></details>
-        <details><summary>El antivirus o Chrome lo marcó como virus al descargar, ¿es seguro?</summary><p>Sí. Es un falso positivo porque el archivo es nuevo y no está firmado digitalmente; algunos antivirus lo bloquean por precaución. No contiene virus (son solo scripts, código fuente y la extensión, todo de código abierto). Verifica el SHA-256 publicado y pulsa «Conservar», o bájalo desde la página de Releases.</p></details>
+        <details><summary>El antivirus o Chrome lo marcó como virus al descargar, ¿es seguro?</summary><p>Sí. Es un falso positivo porque el archivo es nuevo y no está firmado digitalmente; algunos antivirus lo bloquean por precaución. No contiene virus y puedes revisar el código fuente en el ZIP. Verifica el SHA-256 publicado y pulsa «Conservar», o bájalo desde la página de Releases.</p></details>
         <details><summary>¿Por qué abre una ventana aparte?</summary><p>El motor de IE no se puede incrustar dentro de la pestaña de Chrome, así que la página se muestra en su propia ventana con pestañas.</p></details>
         <details><summary>¿Necesito ser administrador?</summary><p>No. Se instala solo para tu usuario.</p></details>
       </div>

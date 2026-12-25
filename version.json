@@ -1,5 +1,7 @@
 {
-  "version": "1.0.2",
+  "version": "1.1.0",
   "url": "https://alessio034.github.io/ielegacy-web/",
-  "notes": "Corrige la conexión con la extensión instalada desde la Chrome Web Store."
+  "notes": "Instalador de un solo archivo y actualización desde el propio programa.",
+  "setupUrl": "https://github.com/alessio034/ielegacy-web/releases/download/v1.1.0/IELegacySetup.exe",
+  "sha256": "8becc4152b07381182d80b603f9ecee0c0edfabdf35f109f8fe43db0068ae42f"
 }
